@@ -1,0 +1,123 @@
+/* Global Format */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Section */
+header {
+  max-width: 900px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Recipe Image Section */
+figure {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px auto;
+  max-width: 900px;
+  width: 90%;
+}
+
+figure img {
+  border-radius: 8px;
+  object-fit: cover;
+  width: 47%;
+  max-width: 450px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+figure img:hover {
+  transform: scale(1.03);
+}
+
+/* 
+   Sections (Recipe Details, Ingredients, Instructions, Tips)
+ */
+section {
+  max-width: 900px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 2px 5px 10px rgba(0, 128, 0, 0.08);
+}
+
+/* Section Titles */
+section h2 {
+  margin-bottom: 15px;
+  color: #2e7d32;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+/* Lists spacing */
+ul,
+ol {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.ingredients ul li,
+.instructions ol li {
+  margin-bottom: 10px;
+}
+
+.tips ul li {
+  margin-bottom: 8px;
+}
+
+.tips {
+  background-color: #fff8dc;
+}
+
+/* Recipe Link */
+#source {
+  text-align: center;
+  margin: 30px auto;
+}
+
+a {
+  color: #007acc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #004080;
+  text-decoration: underline;
+}
+
+mark {
+  background-color: #c8e6c9;
+  columns: #2e7d32;
+}
